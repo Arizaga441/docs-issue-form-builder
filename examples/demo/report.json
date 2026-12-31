@@ -1,0 +1,12 @@
+{
+  "origin": "original-fictional-fixtures",
+  "status": "pass",
+  "summary": {
+    "fields": 3,
+    "required": 2,
+    "dropdowns": 1
+  },
+  "yaml_round_trip": true,
+  "github_rendering_verified": false,
+  "scope": "local syntax and supported-subset checks; server acceptance unverified"
+}

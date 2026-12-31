@@ -1,0 +1,10 @@
+{
+  "name": "docs-issue-form-builder",
+  "description": "Compile explicitly marked support questions into GitHub Issue Form YAML with field provenance, local subset validation and a reproducible YAML round trip.",
+  "language": "English",
+  "topics": [
+    "python",
+    "web-scraping",
+    "nstdata"
+  ]
+}

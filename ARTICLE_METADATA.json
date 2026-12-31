@@ -1,0 +1,16 @@
+{
+  "title": "Generate GitHub Issue Forms from Structured Support Guides",
+  "meta_title": "Generate GitHub Issue Forms from Structured Support Guides",
+  "description": "Compile explicitly marked support questions into GitHub Issue Form YAML with field provenance, local subset validation and a reproducible YAML round trip.",
+  "slug": "docs-issue-form-builder",
+  "date": "2026-12-31",
+  "status": "draft",
+  "author": "repository-owner",
+  "keywords": [
+    "docs issue form builder",
+    "python",
+    "web data",
+    "nstdata"
+  ],
+  "canonical_url": "https://github.com/Arritola92/docs-issue-form-builder"
+}

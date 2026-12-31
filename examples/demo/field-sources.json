@@ -1,0 +1,20 @@
+[
+  {
+    "id": "summary",
+    "source_section": 1,
+    "source_url": "https://guides.example.test/docs-issue-form-builder",
+    "source_html_sha256": "0e6cf20474731309ae4ee3b74011b986175b0d06bb6be07a3143bdc0799df545"
+  },
+  {
+    "id": "steps",
+    "source_section": 2,
+    "source_url": "https://guides.example.test/docs-issue-form-builder",
+    "source_html_sha256": "0e6cf20474731309ae4ee3b74011b986175b0d06bb6be07a3143bdc0799df545"
+  },
+  {
+    "id": "channel",
+    "source_section": 3,
+    "source_url": "https://guides.example.test/docs-issue-form-builder",
+    "source_html_sha256": "0e6cf20474731309ae4ee3b74011b986175b0d06bb6be07a3143bdc0799df545"
+  }
+]

@@ -1,0 +1,27 @@
+name: Original support request
+description: Report a reproducible fictional fixture issue.
+body:
+- type: input
+  id: summary
+  attributes:
+    label: 'Summary: what changed?'
+    description: Describe the observed behavior & expected result.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Reproduction steps
+    description: Use the original fixture, without credentials.
+  validations:
+    required: true
+- type: dropdown
+  id: channel
+  attributes:
+    label: Fixture channel
+    description: Choose the channel used for the example.
+    options:
+    - 'Stable: original'
+    - Preview & testing
+  validations:
+    required: false
